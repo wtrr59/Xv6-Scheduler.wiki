@@ -155,7 +155,7 @@ time allotment에 도달했을 경우 다음 큐의 제일 뒤로 가게된다.
 
 ## Result
 **CNT**
-![img3](./img/img3.png)
+![img3](https://github.com/wtrr59/Xv6-Scheduler/blob/master/img/img3.png?raw=true)
 
 **TICK**
 ![img4](./img/img4.png)
