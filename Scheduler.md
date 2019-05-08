@@ -16,7 +16,7 @@ Scheduling Procedure in Xv6
 ## Main Concept
 
 
-![](/Users/mac/Desktop/스크린샷_2019-04-28_오후_6.42.47.png)
+![](/Users/mac/Desktop/img1.png)
 
 
 
