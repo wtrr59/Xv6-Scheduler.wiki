@@ -70,7 +70,7 @@ Proc 구조체에는 Stride 스케줄링을 위한 union과 해당 Process가 �
 .
 ## Linked List Data Structure
   
-![img2](./img/img2.png)
+![img2](https://github.com/wtrr59/Xv6-Scheduler/blob/master/img/img2.png?raw=true)
 
 ```c
 //proc.c
