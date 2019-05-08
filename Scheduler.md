@@ -1,6 +1,6 @@
 # STRIDE & MLFQ SCHEDULING  
 
-.
+
 
 ## How to Implement
 
@@ -11,13 +11,13 @@ Scheduling Procedure in Xv6
 
 본문에서는 첫번째 절차를 수정할 것이다.  
   
-.
+
 
 ## Main Concept
 
 
+![](/Users/mac/Desktop/스크린샷_2019-04-28_오후_6.42.47.png)
 
-![스크린샷_2019-04-28_오후_6.42.47](/uploads/3893d7fd64657ea74483b78f2f1d86a3/스크린샷_2019-04-28_오후_6.42.47.png)
 
 
 Scheduling Procedure in STRIDE & MLFQ algorithm
