@@ -16,7 +16,7 @@ Scheduling Procedure in Xv6
 ## Main Concept
 
 
-![img1](./img/img1.png)
+![img1](https://github.com/wtrr59/Xv6-Scheduler/blob/master/img/img1.png?raw=true)
 
 
 
