@@ -158,6 +158,6 @@ time allotment에 도달했을 경우 다음 큐의 제일 뒤로 가게된다.
 ![img3](https://github.com/wtrr59/Xv6-Scheduler/blob/master/img/img3.png?raw=true)
 
 **TICK**
-![img4](./img/img4.png)
+![img4](https://github.com/wtrr59/Xv6-Scheduler/blob/master/img/img4.png?raw=true)
 
 Xv6의 1tick 당 시간과 Test program의 1cnt 당 시간이 일치하지 않기 때문에 위와같은 차이가 발생하게된다.
