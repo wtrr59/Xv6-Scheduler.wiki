@@ -16,7 +16,7 @@ Scheduling Procedure in Xv6
 ## Main Concept
 
 
-![](/Users/mac/Desktop/img1.png)
+![img1](./img/img1.png)
 
 
 
@@ -70,7 +70,7 @@ Proc 구조체에는 Stride 스케줄링을 위한 union과 해당 Process가 �
 .
 ## Linked List Data Structure
   
-![스크린샷_2019-04-28_오후_7.59.34](/uploads/18f8dda9c38c7bdbb5cf01de191d5dfa/스크린샷_2019-04-28_오후_7.59.34.png)  
+![img2](./img/img2.png)
 
 ```c
 //proc.c
@@ -155,9 +155,9 @@ time allotment에 도달했을 경우 다음 큐의 제일 뒤로 가게된다.
 
 ## Result
 **CNT**
-![스크린샷_2019-04-29_오전_12.43.34](/uploads/731dc173b97e24e16f3422d90fb46736/스크린샷_2019-04-29_오전_12.43.34.png)
+![img3](./img/img3.png)
 
 **TICK**
-![스크린샷_2019-04-29_오전_1.09.51](/uploads/4e8468f5c8c84cb78099856117f97218/스크린샷_2019-04-29_오전_1.09.51.png)
+![img4](./img/img4.png)
 
 Xv6의 1tick 당 시간과 Test program의 1cnt 당 시간이 일치하지 않기 때문에 위와같은 차이가 발생하게된다.
